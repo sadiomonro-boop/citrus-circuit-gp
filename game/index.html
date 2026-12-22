@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Citrus Circuit GP — Orchard Kart Racing</title>
+<meta name="description" content="A bright 8-kart orchard racer: drift boosts, five items, a risky dirt shortcut, 3 laps.">
+<style>
+  html, body { margin: 0; padding: 0; background: #7ec850; height: 100%; overflow: hidden;
+    font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif; }
+  #wrap { display: flex; align-items: center; justify-content: center; height: 100vh; }
+  canvas { width: min(100vw, 177.78vh); height: min(56.25vw, 100vh); display: block;
+    box-shadow: 0 10px 40px rgba(20, 60, 10, .45); border-radius: 6px; background: #8fd95e; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<noscript>Citrus Circuit GP needs JavaScript enabled to race.</noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
